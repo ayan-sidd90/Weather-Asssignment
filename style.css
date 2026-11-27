@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #ffd369;
+}
+
+header p {
+    color: #d5dce5;
+}
+
+main {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ffd369;
+    color: #141e30;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffbd39;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 20px;
+    color: #ffd369;
+}
+
+.weather-card {
+    margin-top: 25px;
+}
+
+.hidden {
+    display: none;
+}
+
+.weather-card h2 {
+    font-size: 27px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+#temperature {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+#description {
+    font-size: 18px;
+    color: #ffd369;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.detail-box {
+    flex: 1;
+    padding: 20px 10px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.detail-box span {
+    font-size: 25px;
+}
+
+.detail-box p {
+    margin: 10px 0;
+    color: #d5dce5;
+}
+
+.detail-box h3 {
+    font-size: 18px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #c4cbd4;
+    font-size: 13px;
+}
+
+@media (max-width: 400px) {
+    main {
+        padding: 20px 12px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #temperature {
+        font-size: 45px;
+    }
+}
